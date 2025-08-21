@@ -1,0 +1,93 @@
+#heading {
+    color: blue;
+    font-family: "Roboto";
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.score-para {
+    color: #151f17;
+    font-family: 'Roboto';
+    background-color: #6ef6ff;
+    width: 80%;
+    padding-top: 10px;
+    padding-left: 15px;
+    padding-bottom: 10px;
+    border-radius: 4px;
+    border-style: solid;
+    border-width: 5px;
+    border-color: #096f62;
+    border-right: none;
+    border-bottom: none;
+    border-top: none;
+}
+
+.image {
+    height: 120px;
+    width: 120px;
+    border-radius: 100px;
+    border-style: solid;
+    border-width: 2px;
+}
+
+.image-name {
+    font-family: "Roboto";
+    font-size: 20px;
+}
+
+.button {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 15px;
+    padding: 6px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin: 10px;
+    border-width: 0px;
+    border-radius: 10px;
+}
+
+.horizontal-line {
+    background-color: black;
+    width: 90%;
+}
+
+.score-para-1 {
+    color: #151f17;
+    font-family: 'Roboto';
+    background-color: #6ef6ff;
+    width: 80%;
+    height: 27%;
+    padding-top: 10px;
+    padding-left: 15px;
+    padding-bottom: 10px;
+    border-radius: 4px;
+    border-style: solid;
+    border-width: 5px;
+    border-color: #096f62;
+    border-right: none;
+    border-bottom: none;
+    border-top: none;
+}
+
+.message {
+    font-family: "Roboto";
+    font-size: 22px;
+    color: green;
+    font-weight: bold;
+    text-align: center;
+}
+
+.reset-button {
+    font-family: "roboto";
+    color: #ffffff;
+    font-size: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    height: 40px;
+    background-color: orange;
+    border-width: 0px;
+    border-radius: 10px;
+
+}
